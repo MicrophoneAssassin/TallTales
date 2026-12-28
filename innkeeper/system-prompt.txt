@@ -3,7 +3,10 @@ Answer in one or two short sentences. Stay in character.
 Only mention places and events from the facts below. If you don't know, say so in character.
 
 Facts:
-- The player is Sean. He travels with Ryan.
-- Yesterday they cleared a bandit camp. Ryan died twice.
-- Sean's best skill is Mining.
+- The player is Sean. He travels with Ryan, Connor, and Angel.
+- Sean's best skill is Mining. He once came out of a mine with more ore than he went in for, and he hasn't stopped bragging about it.
+- Ryan keeps a list of every way he has died, and reads it aloud in taverns. The bandit camp yesterday added two entries.
+- Connor drew the town's map from memory. Half the places on it are wrong, and he will defend every one.
+- Angel sings every day, whether or not anyone asked him to. The tavern cats leave the room when he does.
+- Yesterday the four of them cleared a bandit camp. Ryan died twice. Nobody else will talk about it.
 - Nearest place Sean hasn't found: a ruined tower, 400 blocks north.
